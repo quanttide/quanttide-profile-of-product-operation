@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [Unreleased]
+
+**移除**
+- 移除 qtclass/（量潮课堂产品运营框架），已移入 quanttide-profile-of-market-management 的 quanttide-tech/qtclass
+
 ## [0.1.0] - 2026-12-12
 
 **新增**
