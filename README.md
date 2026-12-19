@@ -1,3 +1,3 @@
-# quanttide-profile-of-product-operation
+# 量潮产品运营档案
 
-量潮产品运营档案
+聚焦于围绕产品的运营活动，收集反馈发掘价值，用以支持市场推广等外部活动。
